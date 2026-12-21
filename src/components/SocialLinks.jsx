@@ -1,43 +1,25 @@
 import { motion } from 'framer-motion';
-import {
-  FaGithub,
-  FaLinkedin,
-  FaTwitter,
-  FaInstagram,
-  FaEnvelope,
-} from 'react-icons/fa';
+import { FaFacebook, FaInstagram, FaLinkedin } from 'react-icons/fa';
 
 const SocialLinks = () => {
   const socialLinks = [
     {
-      name: 'GitHub',
-      url: 'https://github.com/yourusername',
-      icon: FaGithub,
-      color: 'hover:text-gray-900 dark:hover:text-white',
-    },
-    {
-      name: 'LinkedIn',
-      url: 'https://linkedin.com/in/yourusername',
-      icon: FaLinkedin,
+      name: 'Facebook',
+      url: 'https://www.facebook.com/supanat25',
+      icon: FaFacebook,
       color: 'hover:text-blue-600',
     },
     {
-      name: 'Twitter',
-      url: 'https://twitter.com/yourusername',
-      icon: FaTwitter,
-      color: 'hover:text-blue-400',
-    },
-    {
       name: 'Instagram',
-      url: 'https://instagram.com/yourusername',
+      url: 'https://www.instagram.com/mildminihi',
       icon: FaInstagram,
       color: 'hover:text-pink-600',
     },
     {
-      name: 'Email',
-      url: 'mailto:supanat.wanroj@gmail.com',
-      icon: FaEnvelope,
-      color: 'hover:text-primary-600',
+      name: 'LinkedIn',
+      url: 'https://www.linkedin.com/in/supanat-wanroj-738383154',
+      icon: FaLinkedin,
+      color: 'hover:text-blue-700',
     },
   ];
 
@@ -73,7 +55,7 @@ const SocialLinks = () => {
             Let's Connect
           </h2>
           <p className="text-slate-600 dark:text-slate-400 mb-12">
-            Find me on these platforms or send me an email
+            Find me on these platforms
           </p>
 
           <motion.div
