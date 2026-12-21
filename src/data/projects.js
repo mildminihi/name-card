@@ -12,7 +12,10 @@ export const projects = [
     summary:
       'iOS app for couples to track shared expenses, see who owes what and settle up fairly. Bilingual (EN/TH) and privacy-first with on-device SwiftData.',
     tags: ['Swift', 'SwiftUI', 'SwiftData', 'App Store'],
-    links: [{ label: 'Website', url: gh('couplewallet-site') }],
+    links: [
+      { label: 'App Store', url: 'https://apps.apple.com/th/app/couplewallet/id6756059219' },
+      { label: 'Website', url: gh('couplewallet-site') },
+    ],
     featured: true,
   },
   {
@@ -29,7 +32,10 @@ export const projects = [
     emoji: '🧭',
     summary: 'Mobile app published on the App Store.',
     tags: ['iOS', 'App Store'],
-    links: [{ label: 'Source', url: gh('wangpah') }],
+    links: [
+      { label: 'App Store', url: 'https://apps.apple.com/th/app/wangpah/id6847138316' },
+      { label: 'Source', url: gh('wangpah') },
+    ],
   },
   {
     name: 'BKK Outbreak',
@@ -37,7 +43,7 @@ export const projects = [
     emoji: '🦠',
     summary: 'Mobile app published on the App Store.',
     tags: ['iOS', 'App Store'],
-    links: [],
+    links: [{ label: 'App Store', url: 'https://apps.apple.com/th/app/bkk-outbreak/id6846594496' }],
   },
   {
     name: 'STAYGO',
