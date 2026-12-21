@@ -23,9 +23,21 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="min-h-screen flex items-center justify-center px-6 bg-gradient-to-br from-slate-50 to-primary-50 dark:from-slate-900 dark:to-slate-800"
+      className="relative min-h-screen flex items-center justify-center px-6 bg-gradient-to-br from-slate-50 to-primary-50 dark:from-slate-900 dark:to-slate-800"
     >
-      <div className="container mx-auto max-w-4xl text-center">
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <motion.div
+          animate={{ x: [0, 60, 0], y: [0, 40, 0] }}
+          transition={{ duration: 14, repeat: Infinity }}
+          className="absolute -top-24 -left-24 w-[28rem] h-[28rem] rounded-full bg-primary-400/30 blur-3xl"
+        />
+        <motion.div
+          animate={{ x: [0, -50, 0], y: [0, -40, 0] }}
+          transition={{ duration: 16, repeat: Infinity }}
+          className="absolute -bottom-24 -right-24 w-[32rem] h-[32rem] rounded-full bg-emerald-300/30 dark:bg-primary-700/30 blur-3xl"
+        />
+      </div>
+      <div className="container mx-auto max-w-4xl text-center relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
@@ -42,7 +54,7 @@ const Hero = () => {
           </motion.p>
 
           {/* Name with typing effect */}
-          <h1 className="text-5xl md:text-7xl font-bold text-slate-900 dark:text-white mb-4">
+          <h1 className="text-5xl md:text-7xl font-extrabold bg-gradient-to-r from-primary-700 via-primary-500 to-emerald-400 bg-clip-text text-transparent mb-4">
             {displayText}
             <motion.span
               animate={{ opacity: [1, 0] }}
@@ -89,17 +101,18 @@ const Hero = () => {
               Get In Touch
             </motion.a>
             <motion.a
-              href="#experience"
+              href="#projects"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="px-8 py-3 bg-white dark:bg-slate-800 border-2 border-primary-600 text-primary-600 dark:text-primary-400 rounded-lg font-medium hover:bg-primary-50 dark:hover:bg-slate-700 transition-colors"
             >
-              View My Work
+              View My Projects
             </motion.a>
           </motion.div>
         </motion.div>
 
-        {/* Scroll Indicator */}
+      </div>
+      {/* Scroll Indicator */}
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
@@ -114,7 +127,6 @@ const Hero = () => {
             <motion.div className="w-1 h-3 bg-primary-600 dark:bg-primary-400 rounded-full" />
           </motion.div>
         </motion.div>
-      </div>
     </section>
   );
 };
