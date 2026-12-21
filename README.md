@@ -60,6 +60,7 @@ Update the following files with your information:
    - Update URLs with your social media profiles
    - Modify email address
 
+3. **Projects** (`src/components/Projects.jsx`, data in `src/data/projects.js`)
 3. **Education** (`src/components/Education.jsx`)
    - Add your educational background
    - Update degrees, institutions, and achievements
