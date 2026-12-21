@@ -1,6 +1,6 @@
 // Published apps & websites. Edit this file to add / update the portfolio.
+// Only public store/site links here (no GitHub).
 // To link an app to its App Store page, add { label: 'App Store', url: '...' } to its links.
-const gh = (name) => `https://github.com/mildminihi/${name}`;
 
 export const categories = ['All', 'iOS Apps', 'Websites'];
 
@@ -14,7 +14,6 @@ export const projects = [
     tags: ['Swift', 'SwiftUI', 'SwiftData', 'App Store'],
     links: [
       { label: 'App Store', url: 'https://apps.apple.com/th/app/couplewallet/id6756059219' },
-      { label: 'Website', url: gh('couplewallet-site') },
     ],
     featured: true,
   },
@@ -26,7 +25,6 @@ export const projects = [
     tags: ['iOS', 'App Store'],
     links: [
       { label: 'App Store', url: 'https://apps.apple.com/th/app/jaiyen-buy-mindfully/id6841325051' },
-      { label: 'Website', url: gh('jaiyen-site') },
     ],
   },
   {
@@ -37,7 +35,6 @@ export const projects = [
     tags: ['iOS', 'App Store'],
     links: [
       { label: 'App Store', url: 'https://apps.apple.com/th/app/wangpah/id6847138316' },
-      { label: 'Source', url: gh('wangpah') },
     ],
   },
   {
@@ -58,7 +55,6 @@ export const projects = [
     tags: ['Next.js', 'React', 'Tailwind'],
     links: [
       { label: 'staygoch.com', url: 'https://staygoch.com' },
-      { label: 'Source', url: gh('staygo-web') },
     ],
     featured: true,
   },
