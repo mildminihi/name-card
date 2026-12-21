@@ -1,6 +1,6 @@
 import { motion, AnimatePresence } from 'framer-motion';
 import { useState } from 'react';
-import { FaGithub, FaExternalLinkAlt, FaApple } from 'react-icons/fa';
+import { FaExternalLinkAlt, FaApple } from 'react-icons/fa';
 import { projects, categories } from '../data/projects';
 
 const Projects = () => {
@@ -98,7 +98,7 @@ const Projects = () => {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 text-sm font-medium text-primary-600 dark:text-primary-400 hover:underline"
                     >
-                      {l.url.includes('apple.com') ? <FaApple /> : l.url.includes('github.com') ? <FaGithub /> : <FaExternalLinkAlt />}
+                      {l.url.includes('apple.com') ? <FaApple /> : <FaExternalLinkAlt />}
                       {l.label}
                     </a>
                   ))}
