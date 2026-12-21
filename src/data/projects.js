@@ -8,7 +8,7 @@ export const projects = [
   {
     name: 'CoupleWallet',
     category: 'iOS Apps',
-    emoji: '💑',
+    image: 'projects/couplewallet.png',
     summary:
       'Cute buddy finance app for easy use. Track shared expenses as a couple, see who owes what and settle up fairly. Bilingual (EN/TH) and privacy-first with on-device SwiftData.',
     tags: ['Swift', 'SwiftUI', 'SwiftData', 'App Store'],
@@ -21,7 +21,7 @@ export const projects = [
   {
     name: 'Jaiyen: Buy Mindfully',
     category: 'iOS Apps',
-    emoji: '🌿',
+    image: 'projects/jaiyen.png',
     summary: 'Wait for sale, spend less. Buy mindfully.',
     tags: ['iOS', 'App Store'],
     links: [
@@ -32,7 +32,7 @@ export const projects = [
   {
     name: 'Wangpah',
     category: 'iOS Apps',
-    emoji: '🧭',
+    image: 'projects/wangpah.png',
     summary: 'Status app for close friends.',
     tags: ['iOS', 'App Store'],
     links: [
@@ -43,7 +43,7 @@ export const projects = [
   {
     name: 'BKK Outbreak',
     category: 'iOS Apps',
-    emoji: '🦠',
+    image: 'projects/bkk-outbreak.png',
     summary: 'Survive Bangkok\'s zombie night.',
     tags: ['iOS', 'App Store'],
     links: [{ label: 'App Store', url: 'https://apps.apple.com/th/app/bkk-outbreak/id6846594496' }],
@@ -51,7 +51,8 @@ export const projects = [
   {
     name: 'STAYGO',
     category: 'Websites',
-    emoji: '🎲',
+    image: 'projects/staygo.png',
+    logo: true,
     summary:
       'Official website of the STAYGO YouTube channel, with online board games and gameplay helper tools.',
     tags: ['Next.js', 'React', 'Tailwind'],
