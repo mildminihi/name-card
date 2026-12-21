@@ -10,7 +10,7 @@ export const projects = [
     category: 'iOS Apps',
     emoji: '💑',
     summary:
-      'iOS app for couples to track shared expenses, see who owes what and settle up fairly. Bilingual (EN/TH) and privacy-first with on-device SwiftData.',
+      'Cute buddy finance app for easy use. Track shared expenses as a couple, see who owes what and settle up fairly. Bilingual (EN/TH) and privacy-first with on-device SwiftData.',
     tags: ['Swift', 'SwiftUI', 'SwiftData', 'App Store'],
     links: [
       { label: 'App Store', url: 'https://apps.apple.com/th/app/couplewallet/id6756059219' },
@@ -22,7 +22,7 @@ export const projects = [
     name: 'Jaiyen: Buy Mindfully',
     category: 'iOS Apps',
     emoji: '🌿',
-    summary: 'Mobile app published on the App Store, taken from MVP spec all the way to release.',
+    summary: 'Wait for sale, spend less. Buy mindfully.',
     tags: ['iOS', 'App Store'],
     links: [
       { label: 'App Store', url: 'https://apps.apple.com/th/app/jaiyen-buy-mindfully/id6841325051' },
@@ -33,7 +33,7 @@ export const projects = [
     name: 'Wangpah',
     category: 'iOS Apps',
     emoji: '🧭',
-    summary: 'Mobile app published on the App Store.',
+    summary: 'Status app for close friends.',
     tags: ['iOS', 'App Store'],
     links: [
       { label: 'App Store', url: 'https://apps.apple.com/th/app/wangpah/id6847138316' },
@@ -44,7 +44,7 @@ export const projects = [
     name: 'BKK Outbreak',
     category: 'iOS Apps',
     emoji: '🦠',
-    summary: 'Mobile app published on the App Store.',
+    summary: 'Survive Bangkok\'s zombie night.',
     tags: ['iOS', 'App Store'],
     links: [{ label: 'App Store', url: 'https://apps.apple.com/th/app/bkk-outbreak/id6846594496' }],
   },
