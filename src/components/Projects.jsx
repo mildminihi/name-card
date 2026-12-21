@@ -60,8 +60,19 @@ const Projects = () => {
                     Featured
                   </span>
                 )}
-                <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-primary-400 to-primary-700 flex items-center justify-center text-2xl mb-4 shadow-lg shadow-primary-600/30 group-hover:rotate-6 transition-transform">
-                  {p.emoji}
+                <div
+                  className={`w-20 h-20 mb-4 overflow-hidden shadow-lg shadow-slate-900/20 group-hover:rotate-3 transition-transform ${
+                    p.logo
+                      ? 'rounded-2xl bg-slate-100 dark:bg-slate-200 p-2 flex items-center justify-center'
+                      : 'rounded-[22%]'
+                  }`}
+                >
+                  <img
+                    src={`${import.meta.env.BASE_URL}${p.image}`}
+                    alt={`${p.name} icon`}
+                    loading="lazy"
+                    className={p.logo ? 'w-full h-full object-contain' : 'w-full h-full object-cover'}
+                  />
                 </div>
                 <p className="text-xs uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">
                   {p.category}
