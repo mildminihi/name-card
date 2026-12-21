@@ -19,12 +19,15 @@ export const projects = [
     featured: true,
   },
   {
-    name: 'Jaiyen',
+    name: 'Jaiyen: Buy Mindfully',
     category: 'iOS Apps',
     emoji: '🌿',
     summary: 'Mobile app published on the App Store, taken from MVP spec all the way to release.',
     tags: ['iOS', 'App Store'],
-    links: [{ label: 'Website', url: gh('jaiyen-site') }],
+    links: [
+      { label: 'App Store', url: 'https://apps.apple.com/th/app/jaiyen-buy-mindfully/id6841325051' },
+      { label: 'Website', url: gh('jaiyen-site') },
+    ],
   },
   {
     name: 'Wangpah',
