@@ -20,10 +20,10 @@ const Projects = () => {
             Portfolio
           </p>
           <h2 className="text-4xl md:text-5xl font-bold text-slate-900 dark:text-white">
-            Apps &amp; Websites I've Built
+            Apps &amp; Websites I've Shipped
           </h2>
           <p className="mt-4 text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
-            A collection of things I made: iOS &amp; macOS apps, web apps, websites and games.
+            iOS apps live on the App Store, plus the STAYGO website.
           </p>
         </motion.div>
 
@@ -43,7 +43,7 @@ const Projects = () => {
           ))}
         </div>
 
-        <motion.div layout className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <motion.div layout className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 justify-center">
           <AnimatePresence mode="popLayout">
             {list.map((p) => (
               <motion.article
@@ -87,7 +87,7 @@ const Projects = () => {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 text-sm font-medium text-primary-600 dark:text-primary-400 hover:underline"
                     >
-                      {l.label === 'Live' ? <FaExternalLinkAlt /> : <FaGithub />}
+                      {l.url.includes('staygoch.com') ? <FaExternalLinkAlt /> : <FaGithub />}
                       {l.label}
                     </a>
                   ))}
